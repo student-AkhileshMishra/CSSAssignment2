@@ -1,0 +1,130 @@
+body{
+    height: 244vh;
+    background-color: aqua;
+    background-image: url(https://images.unsplash.com/photo-1582228096960-7f5d2ec4aa8e?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 8px solid greenyellow;
+    margin: 0%;
+}
+ 
+#header{
+    display: flex;
+    justify-content: space-evenly;
+}
+#a{
+    height: 150px;
+    width: 350px;
+    background-color: black;
+    border: 7px solid red ;
+    border-radius: 35px;
+    color: white;
+    font-style: italic;
+    margin-top: 30px;
+    font-size: xx-large;
+    text-align: center;
+    line-height: 50px;
+    padding-left: 30px;
+}
+#b{
+    height: 65px;
+    width: 480px;
+    background-color: black;
+    border: 7px solid red ;
+    border-radius: 35px;
+    color: white;
+    font-style: italic;
+    margin-top: 40px;
+    font-size: xx-large;
+    text-align: center;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    padding-right: 28px;
+}
+#c{
+    height: 150px;
+    width: 350px;
+    background-color: black;
+    border: 7px solid red ;
+    border-radius: 35px;
+    color: white;
+    font-style: italic;
+    margin-top: 30px;
+    text-align: center;
+    font-size: x-large;
+    line-height: 47px;
+}
+#main{
+    display: flex;
+}
+#m1{
+    height: 430px;
+    width: 430px;
+    background-color: rgb(70,160,160);
+    border: 7px solid gray;
+    border-radius: 50%;
+    text-align: center;
+    font-style: italic;
+    text-decoration:underline ;
+    margin-top: 200px;
+
+}
+.a{
+    margin-top: 140px;
+    font-weight: bold;
+    font-size: large;
+}
+.b{
+    font-weight: bold;
+    font-size: large;
+}
+#m2{
+    height: 770px;
+    width: 500px;
+    border: 7px dashed red;
+    color: red;
+    text-align: center;
+    line-height: px;
+}
+#m3{
+    height: 100px;
+    width: 500px;
+    background-color: black;
+    border: 7px solid red;
+    border-radius: 35px;
+    font-style: italic;
+    color: white;
+    text-align: center;
+    align-items: center;   
+    margin-left: 500px;
+}
+#footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+.f1{
+    width: 25%;
+    background-color: aqua;
+    border: 7px solid green;
+    border-radius: 35px;
+    margin-top: 60px;
+    color: navy;
+}
+#footer1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.f2{
+    width: 25%;
+    background-color: aqua;
+    border: 7px solid green;
+    border-radius: 35px; 
+    color: navy;
+}
+ul,li{
+    margin-left: 50px;
+}
+h2{
+    text-align: center;
+}
